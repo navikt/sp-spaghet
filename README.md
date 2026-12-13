@@ -1,8 +1,10 @@
 # Spaghet
 
-![Bygg og deploy](https://github.com/navikt/helse-spaghet/actions/workflows/main.yml/badge.svg)
+![Bygg og deploy](https://github.com/navikt/sp-spaghet/actions/workflows/main.yml/badge.svg)
 
 Samler data om behandlingene i Spleis og Spesialist til dataanalyse, og forteller på Slack om vedtaksperioder som venter.
+
+Imaget heter `sp-spaghet` som repoet, men Nais-applikasjonen heter av historiske grunner `spaghet` og ikke `sp-spaghet`.
 
 ## Hva appen gjør
 

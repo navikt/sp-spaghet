@@ -1,6 +1,6 @@
 [versions]
 tbdLibs = "20261210.0930"
-sykepengerGradlePlugins = "20261209.1504"
+sykepengerGradlePlugins = "20261213.1315"
 
 [libraries]
 flyway-postgresql = "org.flywaydb:flyway-database-postgresql:13.13.0"
@@ -12,7 +12,7 @@ mockk = "io.mockk:mockk:1.14.13"
 
 rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
 
-sykepengerLibs-logging = "no.nav.sykepenger.libs:logging:20261201.1521"
+sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261213.1335"
 
 tbdLibs-azureTokenClientDefault = { module = "com.github.navikt.tbd-libs:azure-token-client-default", version.ref = "tbdLibs" }
 tbdLibs-retry = { module = "com.github.navikt.tbd-libs:retry", version.ref = "tbdLibs" }
@@ -23,4 +23,4 @@ tbdLibs-postgresTestdatabaser = { module = "com.github.navikt.tbd-libs:postgres-
 tbdLibs-rapidsAndRiversTest = { module = "com.github.navikt.tbd-libs:rapids-and-rivers-test", version.ref = "tbdLibs" }
 
 [plugins]
-sykepenger-deployable = { id = "no.nav.sykepenger.deployable", version.ref = "sykepengerGradlePlugins" }
+sykepenger-deployable = { id = "no.nav.sykepenger.gradle-plugins.deployable", version.ref = "sykepengerGradlePlugins" }

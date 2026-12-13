@@ -18,7 +18,7 @@ dependencies {
     implementation(libs.hikari)
     implementation(libs.flyway.postgresql)
     implementation(libs.kotliquery)
-    implementation(libs.sykepengerLibs.logging)
+    implementation(libs.sp.libs.logging)
 
     testImplementation(libs.mockk)
     testImplementation(libs.tbdLibs.rapidsAndRiversTest)
