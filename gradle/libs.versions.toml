@@ -10,7 +10,7 @@ postgresql = "org.postgresql:postgresql:42.7.15"
 
 mockk = "io.mockk:mockk:1.14.13"
 
-rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026111908531795074794"
+rapidsAndRivers = "com.github.navikt:rapids-and-rivers:2026120808331796715208"
 
 sp-libs-logging = "no.nav.sykepenger.libs:sp-libs-logging:20261213.1335"
 
