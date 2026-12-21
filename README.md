@@ -16,7 +16,7 @@ Imaget heter `sp-spaghet` som repoet, men Nais-applikasjonen heter av historiske
 - **Mottar** hendelser på rapiden, de fleste fra Spleis og Spesialist, og tidsstyrte hendelser fra Sprute.
 - **Henter** fødselsnummer og aktør-ID fra Speed, og ekstern dokument-ID for inntektsmeldinger fra Spedisjon.
 - **Sender** meldingene til Slack som `slackmelding` på rapiden, og Spammer poster dem.
-- **Deler** databasen med BigQuery gjennom Datastream. Oppsettet ligger i sp-bigquery-terraform, og modellene i sp-dbt.
+- **Deler** databasen med BigQuery gjennom Datastream. Oppsettet ligger i sp-terraform, og modellene i sp-dbt.
 
 ## Henvendelser
 
